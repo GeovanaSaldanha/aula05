@@ -1,0 +1,15 @@
+{
+  "name": "aula05",
+  "version": "1.0.0",
+  "description": "Aula 05 - Event loop, call stack, microtasks e macrotasks",
+  "scripts": {
+    "ex1": "node exercicio1.js",
+    "ex2": "node exercicio2.js",
+    "ex3": "node exercicio3.js",
+    "ex4": "node exercicio4.js",
+    "ex5": "node exercicio5.js",
+    "all": "node exercicio1.js && node exercicio2.js && node exercicio3.js && node exercicio4.js && node exercicio5.js"
+  },
+  "author": "GeovanaSaldanha",
+  "license": "ISC"
+}
